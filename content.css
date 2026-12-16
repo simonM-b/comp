@@ -65,6 +65,11 @@ a {
   text-align: center;
 }
 
+.hover:hover {
+  outline: yellow 2px solid;
+
+}
+
 .back:hover {
   outline: yellow 2px solid;
 }
@@ -155,6 +160,11 @@ a {
   color: white;
   padding: 10px;
   text-align: center;
+}
+
+.kid:hover {
+  outline: yellow 2px solid;
+
 }
 
 .inp-a {
