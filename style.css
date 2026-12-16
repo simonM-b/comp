@@ -6,13 +6,13 @@ body {
   margin: 0;
   background-image: radial-gradient(black, black, #1e2231);
   font-family: sans-serif;
-
 }
 
 
 #err1 {
   display: none;
   color: white;
+  font-size: 16pt;
 }
 
 @media (max-width: 550px) {

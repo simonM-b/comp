@@ -1,0 +1,97 @@
+body {
+  width: 100vw;
+  height: 100vh;
+  display: grid;
+  padding: 0;
+  margin: 0;
+  background-image: radial-gradient(black, black, #1e2231);
+  font-family: sans-serif;
+  align-items: center;
+  justify-content: center;
+}
+
+main {
+  width: 100vw;
+}
+
+.card {
+  background-color: black;
+  height: 90vh;
+  width: clamp(550px, 100%, 800px);
+  margin: auto;
+  border-radius: 20px;
+  padding: 20px;
+  box-sizing: border-box;
+  border-color: white;
+  border-width: 1px;
+  border-style: solid;
+  margin-top: 10px;
+  color: white;
+  overflow: scroll;
+  position: relative;
+  gap: 10px;
+}
+
+.card h2 {
+  text-align: center;
+}
+
+a {
+  text-decoration: none;
+
+}
+
+.back {
+  outline: 1px white solid;
+  background-color: #0f1219;
+  border-radius: 10px;
+  margin-top: 10px;
+  color: white;
+  padding: 10px;
+  text-align: center;
+}
+
+.back:hover {
+  outline: yellow 2px solid;
+}
+
+.present-card {
+  display: flex;
+  outline: 1px white solid;
+  border-radius: 10px;
+}
+
+.present-card:hover {
+  outline: yellow 2px solid;
+}
+
+.present-card .left {
+  width: 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden
+}
+
+.present-card .left img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  border-bottom-left-radius: 9px;
+  border-top-left-radius: 9px;
+}
+
+.present-card .right {
+  width: 60%;
+  text-align: center;
+  border-left: white 1px solid;
+  padding: 5px;
+  box-sizing: border-box;
+}
+
+.a-present {
+  color: white;
+  text-decoration: none;
+  margin-top: 20px;
+  display: block;
+}
