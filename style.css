@@ -1,0 +1,173 @@
+body {
+  width: 100vw;
+  display: grid;
+  grid-template-rows: 1fr 10fr;
+  padding: 0;
+  margin: 0;
+  background-image: radial-gradient(black, black, #1e2231);
+  font-family: sans-serif;
+
+}
+
+
+#err1 {
+  display: none;
+  color: white;
+}
+
+@media (max-width: 550px) {
+  #main-container {
+    display: none;
+  }
+
+  .main {
+    display: none;
+  }
+
+  .item {
+    display: none;
+  }
+
+  #err1 {
+    display: block;
+  }
+}
+
+
+:root {
+  --spin-speed: 75s;
+}
+
+h1 {
+  font-family: sans-serif;
+  text-align: center;
+  color: white;
+}
+
+#main-container {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  height: 500px;
+  margin: auto;
+}
+
+.main {
+  width: 500px;
+  height: 350px;
+  border-color: #EEE;
+  border-radius: 10px;
+  border-width: 2px;
+
+  display: grid;
+  justify-content: center;
+  align-content: center;
+}
+
+.main>* {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.theSmiley {
+  width: 50px;
+  height: 50px;
+}
+
+.orange img {
+  width: 50px;
+  display: block;
+  margin: 0 auto;
+  margin-top: 50px;
+}
+
+.item {
+  animation: spinAround var(--spin-speed) linear infinite;
+}
+
+#black-hole {
+  --d: 150px;
+  position: absolute;
+  width: var(--d);
+  height: var(--d);
+  border-radius: 50%;
+  background-color: black;
+  left: calc(50vw - var(--d)/2);
+  top: 380px;
+  box-shadow: 0px 0px 50px #424038, inset 0px 0px 20px #424038;
+}
+
+.keepSameRot {
+  width: 150px;
+  height: 150px;
+  background-color: black;
+  border-radius: 50%;
+  translate: 100px 100px;
+  box-shadow: 0px 0px 3px black, inset 0px 0px 1px black;
+}
+
+#a {
+  background-color: #c1440e
+}
+
+#a:hover {
+  box-shadow: 0px 0px 30px white, inset 0px 0px 10px white;
+}
+
+#b {
+  background-color: #6b93d6;
+}
+
+#b:hover {
+  box-shadow: 0px 0px 30px white, inset 0px 0px 10px white;
+}
+
+#c {
+  background-color: #9fc164;
+}
+
+#c:hover {
+  box-shadow: 0px 0px 30px white, inset 0px 0px 10px white;
+}
+
+#d {
+  background-color: #5b3b28;
+}
+
+#d:hover {
+  box-shadow: 0px 0px 30px white, inset 0px 0px 10px white;
+}
+
+
+
+.keepSameRot span {
+  position: absolute;
+  translate: 0 calc(50px + 18.9px/2);
+  text-align: center;
+  width: 100%;
+  font-size: 20pt;
+}
+
+.main>*>.keepSameRot {
+  animation: rotate var(--spin-speed) linear infinite reverse;
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes spinAround {
+  from {
+    transform: rotate(0deg) translate(140px) scale(.7);
+  }
+
+  to {
+    transform: rotate(360deg) translate(140px) scale(.7);
+  }
+}
