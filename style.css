@@ -104,6 +104,7 @@ h1 {
   border-radius: 50%;
   translate: 100px 100px;
   box-shadow: 0px 0px 3px black, inset 0px 0px 1px black;
+  cursor: default;
 }
 
 #a {
@@ -145,6 +146,7 @@ h1 {
   translate: 0 calc(50px + 18.9px/2);
   text-align: center;
   width: 100%;
+  cursor: default;
   font-size: 20pt;
 }
 
