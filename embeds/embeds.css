@@ -13,6 +13,56 @@ main {
   height: 92%;
 }
 
+
+.present-card {
+  display: flex;
+  border-radius: 10px;
+  color: white;
+  text-decoration: none;
+  margin-top: 20px;
+}
+
+
+.present-card .left {
+  width: 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden
+}
+
+.present-card .left img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+.present-card .right {
+  width: 60%;
+  text-align: left;
+  border-left: white 1px solid;
+  padding: 5px;
+  box-sizing: border-box;
+}
+
+.present-card .right p {
+  margin-left: 20px;
+
+}
+
+.present-card .right h3 {
+  text-align: center;
+}
+
+.abc {
+
+  width: clamp(550px, 100%, 800px);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+
 .embed {
   width: 100%;
   height: 100%;
